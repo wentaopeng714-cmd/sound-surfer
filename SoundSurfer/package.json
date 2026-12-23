@@ -1,0 +1,24 @@
+{
+  "name": "sound-surfer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.cjs",
+    "test": "node --test tests/*.test.js",
+    "test:surface": "node tests/surface.js",
+    "test:touch": "node tests/browser.cjs --touch --high",
+    "test:mouse": "node tests/browser.cjs",
+    "test:feedback": "node tests/feedback.cjs",
+    "test:audio": "node tests/contrast.js",
+    "music": "node tests/score.cjs Foil.wav"
+  },
+  "dependencies": {
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.58.2"
+  }
+}

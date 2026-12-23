@@ -1,0 +1,32 @@
+
+> sound-surfer@1.0.0 test
+> node --test tests/*.test.js
+
+✔ 01 · 48 s / 720 m · full low route without flight (4.569125ms)
+✔ 02 · both charged high lips, world gravity, two stable intersections (6.3985ms)
+✔ 03 · inverted input keeps the same sign; recoverable speed cap (2.104916ms)
+✔ 04 · mesh join, unwrapped crossing at 360°, continuous exit (5.029083ms)
+✔ 05 · idle never clears (1.860291ms)
+✔ 06 · permanent maximum input cannot clear (5.147459ms)
+✔ 07 · 600 ms late, catch up; support loss retains only earned checkpoints (3.249917ms)
+✔ 08 · unit-speed path and a nondegenerate tangent frame at every beat (2.038833ms)
+✔ 09 · identical hit times, score and landing angles at 30 and 60 fps (13.443167ms)
+✔ 10 · unstable spin loses the landing bonus, then regains the face (2.472375ms)
+✔ 11 · timing determined by swept slit contact and actual angular position (0.461375ms)
+✔ 12 · ordinary release cannot launch; relative 40% displacement = 100° (0.480041ms)
+✔ 13 · a right hold made during the pre-orbit cue survives the transition (3.93375ms)
+✔ 14 · reversing at the end of the orbit never snaps onto the open face (17.150792ms)
+✔ 15 · same centre crossing, different release times have different grades (0.807916ms)
+✔ 16 · holding on the exact centre never earns automatic ordinary cuts (0.6705ms)
+✔ 17 · one press/release pair cannot claim two awards; cancellation is silent (0.085292ms)
+✔ 18 · charged early lift waits for physical contact before launching (0.584125ms)
+✔ 19 · keyboard strike, wrong angle, no grip, and a real recovery after an early attempt (0.99425ms)
+✔ 20 · both edges of each input window are inclusive on the audio clock, between physics steps (1.175292ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 130.161875

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#040609">
+<title>声浪冲浪者 · SOUND SURFER</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060a0b'/%3E%3Cpath d='M3 20 Q10 20 15 12 T29 9 M3 23 Q12 23 17 15 T29 12 M3 26 Q14 26 19 18 T29 15' stroke='%23d2fff8' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
+<style>/* STYLE */</style>
+</head>
+<body data-stage="loading">
+<canvas id="sea" aria-label="声浪冲浪者。向右拖动爬壁，向左拖动下切，听到两声预告后，重拍松手切浪。高线下拉蓄力，白色浪唇处松手起跳。回环时向右拖住。"></canvas>
+<div id="ui">
+ <div id="brand">
+  <svg width="44" height="29" viewBox="0 0 54 36" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round">
+   <path d="M2 21C20 21 18 3 33 3C42 3 44 9 52 9M2 25C21 25 20 7 34 7C42 7 44 13 52 13M2 29C23 29 22 11 35 11C42 11 45 17 52 17M2 33C25 33 24 15 36 15C42 15 45 21 52 21M15 35C27 32 29 19 37 19C42 19 46 25 52 25"/>
+  </svg>
+  <span>声浪冲浪者</span>
+ </div>
+ <section id="home">
+  <h1 aria-label="SOUND SURFER">
+   <svg viewBox="0 0 627 185" fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="square" stroke-linejoin="round" role="img" aria-label="Sound Surfer">
+    <defs>
+     <path id="S" d="M90 17Q84 7 66 7H27C13 7 6 13 6 25C6 36 13 42 28 42H69C84 42 91 48 91 60C91 73 84 79 67 79H28Q11 79 5 68"/>
+     <path id="U" d="M6 8V51Q6 79 35 79H64Q93 79 93 51V8"/>
+     <path id="R" d="M6 78V8H65Q91 8 91 28Q91 49 65 49H8M60 49L92 78"/>
+     <path id="F" d="M6 78V8H87M6 43H74"/>
+    </defs>
+    <g transform="translate(1 0)">
+     <use href="#S"/>
+     <rect x="117" y="7" width="92" height="72" rx="29"/>
+     <use href="#U" x="232"/>
+     <path d="M356 78V8H360L442 78H446V8"/>
+     <path d="M479 78V8H531Q568 8 568 43Q568 78 531 78H479Z"/>
+    </g>
+    <g transform="translate(1 99)">
+     <use href="#S"/><use href="#U" x="110"/><use href="#R" x="226"/><use href="#F" x="339"/>
+     <path d="M512 8H447V78H514M448 43H508"/><use href="#R" x="528"/>
+    </g>
+   </svg>
+  </h1>
+  <div class="meta"><span>120 BPM</span><i></i><span>00:48</span></div>
+  <div class="begin"><div class="slide"><i></i></div>DRAG TO CARVE<small>拖动对线　·　重拍松手</small></div>
+ </section>
+ <button id="sound" aria-label="静音" title="静音 · M">
+  <svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none">
+   <g id="bars"><path d="M4 14v4"/><path d="M10 9v14"/><path d="M16 5v22"/><path d="M22 11v10"/><path d="M28 14v4"/></g>
+   <path id="slash" d="M5 5l22 22"/>
+  </svg>
+ </button>
+ <section id="hud">
+  <div id="score">00000</div><div id="combo"></div>
+  <div id="runTime"></div><div id="progress"><i></i></div>
+  <div id="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div id="hint"></div>
+  <div id="response" aria-live="polite"></div>
+  <div id="balance"><div id="ticks"></div><span class="aim" id="low"></span><span class="aim" id="high"></span><i id="cursor"><b id="beatRing"></b></i></div>
+ </section>
+ <section id="result">
+  <div id="status"></div>
+  <p>TOTAL SCORE</p>
+  <div id="total"></div>
+  <dl><dt>PERFECT CUTS</dt><dd id="perfect"></dd><dt>HIGH LINES</dt><dd id="lines"></dd><dt>FULL ORBIT</dt><dd id="full"></dd></dl>
+  <button id="again">PLAY AGAIN <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10a9 9 0 1 0 0 5M21 3v7h-7"/></svg></button>
+ </section>
+ <div id="resume">TAP TO RESUME</div>
+ <div id="loading"><i></i></div><div id="error"></div>
+</div>
+<script>/* GAME */</script>
+</body></html>

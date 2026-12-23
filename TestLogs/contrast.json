@@ -1,0 +1,78 @@
+{
+  "rate": 44100,
+  "channels": 2,
+  "events": [
+    {
+      "type": "miss",
+      "t": 4.166666666666667,
+      "theta": 25.000000000000266,
+      "combo": 0,
+      "score": 0,
+      "beat": 8,
+      "reason": "NO STROKE",
+      "error": 2.6645352591003757e-13,
+      "inputMs": null,
+      "ms": 0
+    },
+    {
+      "type": "good",
+      "t": 4.1,
+      "theta": 25.000000000000416,
+      "combo": 1,
+      "score": 100,
+      "beat": 8,
+      "high": false,
+      "ms": 0,
+      "when": 4,
+      "error": 3.552713678800501e-14,
+      "inputMs": 99.99999999999964,
+      "action": "release",
+      "bonus": 100,
+      "orbit": false,
+      "launch": false
+    },
+    {
+      "type": "perfect",
+      "t": 4,
+      "theta": 25.000000000000036,
+      "combo": 1,
+      "score": 150,
+      "beat": 8,
+      "high": false,
+      "ms": 0,
+      "when": 4,
+      "error": 3.552713678800501e-14,
+      "inputMs": 0,
+      "action": "release",
+      "bonus": 150,
+      "orbit": false,
+      "launch": false
+    }
+  ],
+  "difference": [
+    {
+      "pair": [
+        "miss",
+        "good"
+      ],
+      "beforeRms": 3.048295805926082e-7,
+      "afterRms": 0.12793115396655041
+    },
+    {
+      "pair": [
+        "miss",
+        "perfect"
+      ],
+      "beforeRms": 2.906436011904762e-7,
+      "afterRms": 0.12038220324603438
+    },
+    {
+      "pair": [
+        "good",
+        "perfect"
+      ],
+      "beforeRms": 3.048295805926082e-7,
+      "afterRms": 0.1395201892832039
+    }
+  ]
+}
